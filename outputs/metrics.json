@@ -1,0 +1,36 @@
+{
+  "clean_orders": 5000,
+  "total_net_revenue_pkr": 36022565.0,
+  "top_products_revenue_pkr": {
+    "Cooler": 8975825.0,
+    "Air Fryer": 6405280.0,
+    "Headphones": 3474115.0,
+    "Fan": 3237650.0,
+    "Webcam": 2677640.0,
+    "Blender": 2404480.0,
+    "Speaker": 2000040.0,
+    "Keyboard": 1887600.0,
+    "Kettle": 1523765.0,
+    "Earbuds": 1470010.0,
+    "Lamp": 1143680.0,
+    "Mouse": 822480.0
+  },
+  "monthly_revenue_pkr": {
+    "2026-01": 6216095.0,
+    "2026-02": 5347210.0,
+    "2026-03": 6243275.0,
+    "2026-04": 5875605.0,
+    "2026-05": 6011465.0,
+    "2026-06": 6328915.0
+  },
+  "review_category_counts": {
+    "Positive Feedback": 904,
+    "Delivery": 110,
+    "Billing": 88,
+    "Product Defect": 66,
+    "Order Fulfillment": 32
+  },
+  "defect_rates_by_product": {},
+  "raw_orders_before_dedup": 5015,
+  "duplicates_removed": 15
+}
