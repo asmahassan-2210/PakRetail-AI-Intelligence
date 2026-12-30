@@ -2,6 +2,9 @@
 
 An end-to-end retail AI analytics, RAG, and multi-agent decision-support platform built for a Pakistani PKR-based e-commerce operation. It combines automated sales/review analytics, a grounded policy knowledge base using ChromaDB and Gemini, a 5-agent orchestrator, and a polished Streamlit dashboard.
 
+## LIVE DEMO
+https://pakretail-ai-intelligence-qgnoepyacypry8knhlbrow.streamlit.app/
+
 ## Key Results
 - **Clean Orders:** 5,000 (15 duplicate records removed)
 - **Net Revenue:** PKR 36,022,565
@@ -36,6 +39,8 @@ Final Hackathon/
 ├── .gitignore
 ├── README.md
 └── requirements.txt
+└── requirements.txt
+```
 
 ## App Screenshots
 
@@ -51,6 +56,8 @@ Final Hackathon/
 ### Screenshot 4
 ![App Screenshot 4](screenshots/FinalHackathonpic4.png)
 
+### Screenshot 5
+![App Screenshot 5](screenshots/finalHackathonpic5.png)
 Features
 1. Data Analytics & Review Classification (src/task1_analytics.py)
 Cleans and deduplicates orders.csv and calculates net revenue in PKR.
